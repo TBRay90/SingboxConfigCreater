@@ -1,3 +1,8 @@
+# Test Data (private)
+test-data/
+TestData/
+*.test.json
+
 # Logs
 logs
 *.log
@@ -7,6 +12,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
 dist
 dist-ssr
@@ -23,5 +29,17 @@ dist-ssr
 *.sln
 *.sw?
 
-# Test Data
-TestData/
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build output
+build
+.cache
+.parcel-cache
+
+# OS files
+Thumbs.db
